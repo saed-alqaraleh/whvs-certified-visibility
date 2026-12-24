@@ -1,0 +1,71 @@
+[
+  {
+    "half_width": "1e-6",
+    "band": "1e-5",
+    "steps": 27,
+    "free_steps": 27,
+    "status": "inconclusive",
+    "reason": "update 5: sample inequalities undecided"
+  },
+  {
+    "half_width": "1e-6",
+    "band": "1e-5",
+    "steps": 26,
+    "free_steps": 3,
+    "status": "inconclusive",
+    "reason": "update 5: sample inequalities undecided"
+  },
+  {
+    "half_width": "1e-6",
+    "band": "1e-6",
+    "steps": 25,
+    "free_steps": 3,
+    "status": "inconclusive",
+    "reason": "update 5: sample inequalities undecided"
+  },
+  {
+    "half_width": "5e-7",
+    "band": "1e-5",
+    "steps": 26,
+    "free_steps": 3,
+    "status": "inconclusive",
+    "reason": "update 9: interval preconditioner too wide"
+  },
+  {
+    "half_width": "1e-7",
+    "band": "1e-5",
+    "steps": 27,
+    "free_steps": 27,
+    "status": "certified"
+  },
+  {
+    "half_width": "1e-7",
+    "band": "1e-5",
+    "steps": 27,
+    "free_steps": 3,
+    "status": "certified"
+  },
+  {
+    "half_width": "1e-7",
+    "band": "1e-6",
+    "steps": 27,
+    "free_steps": 27,
+    "status": "certified"
+  },
+  {
+    "half_width": "2e-7",
+    "band": "1e-5",
+    "steps": 27,
+    "free_steps": 3,
+    "status": "inconclusive",
+    "reason": "update 20: interval preconditioner too wide"
+  },
+  {
+    "half_width": "1e-6",
+    "band": "1e-8",
+    "steps": 25,
+    "free_steps": 3,
+    "status": "inconclusive",
+    "reason": "update 5: sample inequalities undecided"
+  }
+]

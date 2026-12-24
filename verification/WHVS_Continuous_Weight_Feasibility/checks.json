@@ -1,0 +1,288 @@
+[
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        0.0,
+        10000.0
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        0.0,
+        10000.0
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        0.0,
+        10000.0
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        0.0,
+        10000.0
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        0.0,
+        10000.0
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        0.0,
+        10000.0
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        0.0,
+        10000.0
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        0.0,
+        10000.0
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        0.0,
+        10000.0
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        0.0,
+        10000.0
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        0.0,
+        10000.0
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        0.0,
+        10000.0
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        14.420934850893662,
+        637.8933847738407
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        16.073431546829873,
+        814.3464749705743
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        15.672840031862009,
+        762.1186831431424
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        15.733007105666292,
+        640.6906020095536
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        8.225561581045959,
+        719.8578188871275
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        8.354562123221374,
+        607.3435954108083
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        20.015200016173445,
+        666.272370645592
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        18.082887395406544,
+        904.5184690557492
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        0.0,
+        3035.1266476471337
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        0.1575771063460823,
+        868.7294441170634
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        7.916507371402578,
+        680.4011909879414
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "starts.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        2.4447317791420504,
+        767.8202545450835
+      ]
+    ],
+    "direct_brent_lower_endpoint": null
+  },
+  {
+    "source": "old_starts_audit.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        25.410812138588597,
+        715.9749596705656
+      ]
+    ],
+    "direct_brent_lower_endpoint": 25.410812138588117
+  },
+  {
+    "source": "old_starts_audit.json",
+    "checked_ratios": 1001,
+    "intervals": [
+      [
+        34.114867895212136,
+        569.767914821543
+      ]
+    ],
+    "direct_brent_lower_endpoint": 34.1148678952117
+  }
+]

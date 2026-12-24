@@ -1,0 +1,45 @@
+[
+  {
+    "width": "1e-7",
+    "band": ".001",
+    "steps": 27,
+    "free_steps": 1,
+    "status": "inconclusive",
+    "reason": "update 17: interval preconditioner too wide"
+  },
+  {
+    "width": "1e-7",
+    "band": ".0001",
+    "steps": 27,
+    "free_steps": 3,
+    "status": "certified"
+  },
+  {
+    "width": "1e-7",
+    "band": ".0001",
+    "steps": 26,
+    "free_steps": 3,
+    "status": "certified"
+  },
+  {
+    "width": "1.25e-7",
+    "band": "1e-5",
+    "steps": 26,
+    "free_steps": 3,
+    "status": "certified"
+  },
+  {
+    "width": "1.5e-7",
+    "band": "1e-6",
+    "steps": 26,
+    "free_steps": 3,
+    "status": "certified"
+  },
+  {
+    "width": "1.25e-7",
+    "band": "1e-6",
+    "steps": 26,
+    "free_steps": 26,
+    "status": "certified"
+  }
+]

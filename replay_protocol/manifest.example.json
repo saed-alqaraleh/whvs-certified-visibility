@@ -1,0 +1,23 @@
+{
+  "data_kind": "measured",
+  "acceptance": {
+    "min_sampled_margin": null,
+    "max_final_translation_m": null,
+    "max_final_rotation_chart_deg": null,
+    "max_interruption_rate": null
+  },
+  "trials": [
+    {
+      "id": "planar_pilot_01",
+      "route": "planar",
+      "speed": "slow",
+      "reference": "planar_pilot_01/reference.csv",
+      "estimator": "planar_pilot_01/estimator.csv",
+      "start_s": null,
+      "max_age_s": null,
+      "max_reference_gap_s": null,
+      "terminal_updates": 100,
+      "weight_choice": "midpoint"
+    }
+  ]
+}

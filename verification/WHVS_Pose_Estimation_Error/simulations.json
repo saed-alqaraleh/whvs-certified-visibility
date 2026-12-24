@@ -1,0 +1,1202 @@
+[
+  {
+    "case": "case1",
+    "level": 1e-06,
+    "trial": 0,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.001957365316066162,
+    "terminal_switch_norm": 0.059796124070444386,
+    "final_norm": 0.007930880311052954
+  },
+  {
+    "case": "case1",
+    "level": 1e-06,
+    "trial": 1,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.001957379188643027,
+    "terminal_switch_norm": 0.05979589170947079,
+    "final_norm": 0.00793062966992717
+  },
+  {
+    "case": "case1",
+    "level": 1e-06,
+    "trial": 2,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019573406403635696,
+    "terminal_switch_norm": 0.05979337444155229,
+    "final_norm": 0.007928065782715064
+  },
+  {
+    "case": "case1",
+    "level": 1e-06,
+    "trial": 3,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.001957354495971564,
+    "terminal_switch_norm": 0.05979364352231407,
+    "final_norm": 0.007928338142743768
+  },
+  {
+    "case": "case1",
+    "level": 1e-06,
+    "trial": 4,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.001957246417644387,
+    "terminal_switch_norm": 0.059794457132509624,
+    "final_norm": 0.00792916524918806
+  },
+  {
+    "case": "case1",
+    "level": 1e-06,
+    "trial": 5,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019573227488451916,
+    "terminal_switch_norm": 0.0597960729211151,
+    "final_norm": 0.00793082310282833
+  },
+  {
+    "case": "case1",
+    "level": 1e-06,
+    "trial": 6,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.001957267004192409,
+    "terminal_switch_norm": 0.059794960203628775,
+    "final_norm": 0.007929784005818825
+  },
+  {
+    "case": "case1",
+    "level": 1e-06,
+    "trial": 7,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019572758493520137,
+    "terminal_switch_norm": 0.05979516263188271,
+    "final_norm": 0.007929873372243875
+  },
+  {
+    "case": "case1",
+    "level": 1e-06,
+    "trial": 8,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.001957360453079149,
+    "terminal_switch_norm": 0.059795073077684495,
+    "final_norm": 0.007929774376452352
+  },
+  {
+    "case": "case1",
+    "level": 1e-06,
+    "trial": 9,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019572770898762526,
+    "terminal_switch_norm": 0.059795255641730466,
+    "final_norm": 0.007929870754577595
+  },
+  {
+    "case": "case1",
+    "level": 1e-06,
+    "trial": 10,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019572543975351353,
+    "terminal_switch_norm": 0.059795194326954355,
+    "final_norm": 0.00792990478182184
+  },
+  {
+    "case": "case1",
+    "level": 1e-06,
+    "trial": 11,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.001957316835888956,
+    "terminal_switch_norm": 0.05979521544024835,
+    "final_norm": 0.007929824489975899
+  },
+  {
+    "case": "case1",
+    "level": 1e-05,
+    "trial": 0,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019567741250458015,
+    "terminal_switch_norm": 0.059784763541006695,
+    "final_norm": 0.007919282679853538
+  },
+  {
+    "case": "case1",
+    "level": 1e-05,
+    "trial": 1,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019565102337705254,
+    "terminal_switch_norm": 0.05979480028953057,
+    "final_norm": 0.007929587254050909
+  },
+  {
+    "case": "case1",
+    "level": 1e-05,
+    "trial": 2,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019566243480337864,
+    "terminal_switch_norm": 0.059790807020405574,
+    "final_norm": 0.007925595472468154
+  },
+  {
+    "case": "case1",
+    "level": 1e-05,
+    "trial": 3,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.00195691267709841,
+    "terminal_switch_norm": 0.05978745468971215,
+    "final_norm": 0.007922008886423986
+  },
+  {
+    "case": "case1",
+    "level": 1e-05,
+    "trial": 4,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019582403894448097,
+    "terminal_switch_norm": 0.05980180065214773,
+    "final_norm": 0.007936654202204112
+  },
+  {
+    "case": "case1",
+    "level": 1e-05,
+    "trial": 5,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019566600135416667,
+    "terminal_switch_norm": 0.05978875723082282,
+    "final_norm": 0.007923277658878238
+  },
+  {
+    "case": "case1",
+    "level": 1e-05,
+    "trial": 6,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.001957459926700822,
+    "terminal_switch_norm": 0.059794688070803674,
+    "final_norm": 0.007930054567389709
+  },
+  {
+    "case": "case1",
+    "level": 1e-05,
+    "trial": 7,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.001957397974513664,
+    "terminal_switch_norm": 0.0597943597895676,
+    "final_norm": 0.007929593083783321
+  },
+  {
+    "case": "case1",
+    "level": 1e-05,
+    "trial": 8,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019576600480931683,
+    "terminal_switch_norm": 0.059795991353467644,
+    "final_norm": 0.007929912412651112
+  },
+  {
+    "case": "case1",
+    "level": 1e-05,
+    "trial": 9,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019571837319584118,
+    "terminal_switch_norm": 0.05979609454556237,
+    "final_norm": 0.007928299603538767
+  },
+  {
+    "case": "case1",
+    "level": 1e-05,
+    "trial": 10,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.001956421515642015,
+    "terminal_switch_norm": 0.059795718940888844,
+    "final_norm": 0.00792976069482309
+  },
+  {
+    "case": "case1",
+    "level": 1e-05,
+    "trial": 11,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.001956512043890024,
+    "terminal_switch_norm": 0.059795833447499766,
+    "final_norm": 0.007928805759350163
+  },
+  {
+    "case": "case1",
+    "level": 0.0001,
+    "trial": 0,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019531294894171713,
+    "terminal_switch_norm": 0.05990302600707901,
+    "final_norm": 0.008043273993231985
+  },
+  {
+    "case": "case1",
+    "level": 0.0001,
+    "trial": 1,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019602180488750287,
+    "terminal_switch_norm": 0.05962367520233376,
+    "final_norm": 0.007755944318611155
+  },
+  {
+    "case": "case1",
+    "level": 0.0001,
+    "trial": 2,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.001954404431477097,
+    "terminal_switch_norm": 0.05996697089636249,
+    "final_norm": 0.008107327636065354
+  },
+  {
+    "case": "case1",
+    "level": 0.0001,
+    "trial": 3,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019621553716997475,
+    "terminal_switch_norm": 0.05981155155614659,
+    "final_norm": 0.007948974817476574
+  },
+  {
+    "case": "case1",
+    "level": 0.0001,
+    "trial": 4,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019491442198038555,
+    "terminal_switch_norm": 0.05974245250868387,
+    "final_norm": 0.007878390014910483
+  },
+  {
+    "case": "case1",
+    "level": 0.0001,
+    "trial": 5,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019544059107268197,
+    "terminal_switch_norm": 0.05991695572974004,
+    "final_norm": 0.008056018747255447
+  },
+  {
+    "case": "case1",
+    "level": 0.0001,
+    "trial": 6,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019578636998723864,
+    "terminal_switch_norm": 0.059786889554631,
+    "final_norm": 0.007942223501863365
+  },
+  {
+    "case": "case1",
+    "level": 0.0001,
+    "trial": 7,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.001950896483566722,
+    "terminal_switch_norm": 0.059797380610766865,
+    "final_norm": 0.007933762038781574
+  },
+  {
+    "case": "case1",
+    "level": 0.0001,
+    "trial": 8,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.001955683778064654,
+    "terminal_switch_norm": 0.05978252262823517,
+    "final_norm": 0.00796406615240813
+  },
+  {
+    "case": "case1",
+    "level": 0.0001,
+    "trial": 9,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.00195991167973808,
+    "terminal_switch_norm": 0.05980648903039626,
+    "final_norm": 0.00793131384468658
+  },
+  {
+    "case": "case1",
+    "level": 0.0001,
+    "trial": 10,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.001958117268744619,
+    "terminal_switch_norm": 0.05981379631239716,
+    "final_norm": 0.007918556187166421
+  },
+  {
+    "case": "case1",
+    "level": 0.0001,
+    "trial": 11,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019506888727397476,
+    "terminal_switch_norm": 0.05980232462036493,
+    "final_norm": 0.007949030975538684
+  },
+  {
+    "case": "case1",
+    "level": 0.001,
+    "trial": 0,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0018930010100053352,
+    "terminal_switch_norm": 0.05968364420885064,
+    "final_norm": 0.008149249750216563
+  },
+  {
+    "case": "case1",
+    "level": 0.001,
+    "trial": 1,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019778204138053423,
+    "terminal_switch_norm": 0.060233907154745955,
+    "final_norm": 0.008675885519078256
+  },
+  {
+    "case": "case1",
+    "level": 0.001,
+    "trial": 2,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019773203850282917,
+    "terminal_switch_norm": 0.060601871045292695,
+    "final_norm": 0.009016458266301814
+  },
+  {
+    "case": "case1",
+    "level": 0.001,
+    "trial": 3,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019239568020894549,
+    "terminal_switch_norm": 0.061045501259663515,
+    "final_norm": 0.009403754825413039
+  },
+  {
+    "case": "case1",
+    "level": 0.001,
+    "trial": 4,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.001953471494202219,
+    "terminal_switch_norm": 0.06140747949461557,
+    "final_norm": 0.00973164875998984
+  },
+  {
+    "case": "case1",
+    "level": 0.001,
+    "trial": 5,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.001965556385141398,
+    "terminal_switch_norm": 0.06081671738209951,
+    "final_norm": 0.009203846229736709
+  },
+  {
+    "case": "case1",
+    "level": 0.001,
+    "trial": 6,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019483660033882133,
+    "terminal_switch_norm": 0.05965328476991145,
+    "final_norm": 0.007841664075137348
+  },
+  {
+    "case": "case1",
+    "level": 0.001,
+    "trial": 7,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019604037038193356,
+    "terminal_switch_norm": 0.05987773961326283,
+    "final_norm": 0.008017860013543307
+  },
+  {
+    "case": "case1",
+    "level": 0.001,
+    "trial": 8,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019936266441461514,
+    "terminal_switch_norm": 0.059966936309606436,
+    "final_norm": 0.007800437598020766
+  },
+  {
+    "case": "case1",
+    "level": 0.001,
+    "trial": 9,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0018987937640240204,
+    "terminal_switch_norm": 0.059801518236316215,
+    "final_norm": 0.007832236218035683
+  },
+  {
+    "case": "case1",
+    "level": 0.001,
+    "trial": 10,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0018673159710862475,
+    "terminal_switch_norm": 0.059725744863882727,
+    "final_norm": 0.007724204604572007
+  },
+  {
+    "case": "case1",
+    "level": 0.001,
+    "trial": 11,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019330165443193215,
+    "terminal_switch_norm": 0.05966773070364654,
+    "final_norm": 0.007895847502253328
+  },
+  {
+    "case": "case1",
+    "level": 0.01,
+    "trial": 0,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0020808160065165504,
+    "terminal_switch_norm": 0.07338819905743374,
+    "final_norm": 0.028760756199153123
+  },
+  {
+    "case": "case1",
+    "level": 0.01,
+    "trial": 1,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019744266786853037,
+    "terminal_switch_norm": 0.04744445026200583,
+    "final_norm": 0.020013828571454447
+  },
+  {
+    "case": "case1",
+    "level": 0.01,
+    "trial": 2,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0020807609958769513,
+    "terminal_switch_norm": 0.06923979970631361,
+    "final_norm": 0.027300046187590146
+  },
+  {
+    "case": "case1",
+    "level": 0.01,
+    "trial": 3,
+    "mode": "constant",
+    "boundary": true,
+    "minimum_sampled_margin": -0.00017555940540880943,
+    "terminal_switch_norm": null,
+    "final_norm": 1.7403018069339045
+  },
+  {
+    "case": "case1",
+    "level": 0.01,
+    "trial": 4,
+    "mode": "constant",
+    "boundary": true,
+    "minimum_sampled_margin": -2.7517753755645913e-06,
+    "terminal_switch_norm": null,
+    "final_norm": 2.9146034890882575
+  },
+  {
+    "case": "case1",
+    "level": 0.01,
+    "trial": 5,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019681270555131913,
+    "terminal_switch_norm": 0.05195419368297073,
+    "final_norm": 0.021477584591527613
+  },
+  {
+    "case": "case1",
+    "level": 0.01,
+    "trial": 6,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.002103847647960233,
+    "terminal_switch_norm": 0.06130608152326925,
+    "final_norm": 0.007059489772587778
+  },
+  {
+    "case": "case1",
+    "level": 0.01,
+    "trial": 7,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0021114324484000635,
+    "terminal_switch_norm": 0.058493467187721054,
+    "final_norm": 0.008788836013399824
+  },
+  {
+    "case": "case1",
+    "level": 0.01,
+    "trial": 8,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0015048911769184325,
+    "terminal_switch_norm": 0.05942741508028595,
+    "final_norm": 0.007110478685723288
+  },
+  {
+    "case": "case1",
+    "level": 0.01,
+    "trial": 9,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019772986238838497,
+    "terminal_switch_norm": 0.05971117658246258,
+    "final_norm": 0.010285786570143202
+  },
+  {
+    "case": "case1",
+    "level": 0.01,
+    "trial": 10,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0016966335492255569,
+    "terminal_switch_norm": 0.060183086752750546,
+    "final_norm": 0.008216077203256044
+  },
+  {
+    "case": "case1",
+    "level": 0.01,
+    "trial": 11,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0019937969144079304,
+    "terminal_switch_norm": 0.06024754196079799,
+    "final_norm": 0.009030017209172144
+  },
+  {
+    "case": "planar",
+    "level": 1e-06,
+    "trial": 0,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385431652470961,
+    "terminal_switch_norm": 0.0597548921865956,
+    "final_norm": 0.007964608111131071
+  },
+  {
+    "case": "planar",
+    "level": 1e-06,
+    "trial": 1,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385441864850126,
+    "terminal_switch_norm": 0.05975449077568673,
+    "final_norm": 0.007964262741076972
+  },
+  {
+    "case": "planar",
+    "level": 1e-06,
+    "trial": 2,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385441974857018,
+    "terminal_switch_norm": 0.05975442540193763,
+    "final_norm": 0.007964143322292786
+  },
+  {
+    "case": "planar",
+    "level": 1e-06,
+    "trial": 3,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385443981686055,
+    "terminal_switch_norm": 0.05975405225126769,
+    "final_norm": 0.007963782344302383
+  },
+  {
+    "case": "planar",
+    "level": 1e-06,
+    "trial": 4,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385431505079307,
+    "terminal_switch_norm": 0.05975605550788205,
+    "final_norm": 0.007965833245604325
+  },
+  {
+    "case": "planar",
+    "level": 1e-06,
+    "trial": 5,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385443944309508,
+    "terminal_switch_norm": 0.05975515021747343,
+    "final_norm": 0.007964888199611782
+  },
+  {
+    "case": "planar",
+    "level": 1e-06,
+    "trial": 6,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385430950350044,
+    "terminal_switch_norm": 0.05975494342889749,
+    "final_norm": 0.007964575876418018
+  },
+  {
+    "case": "planar",
+    "level": 1e-06,
+    "trial": 7,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385434203150518,
+    "terminal_switch_norm": 0.059755011515112484,
+    "final_norm": 0.007964731652840907
+  },
+  {
+    "case": "planar",
+    "level": 1e-06,
+    "trial": 8,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385443665639421,
+    "terminal_switch_norm": 0.059755088169351156,
+    "final_norm": 0.007964785760790067
+  },
+  {
+    "case": "planar",
+    "level": 1e-06,
+    "trial": 9,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385431652470961,
+    "terminal_switch_norm": 0.059754823209404555,
+    "final_norm": 0.007964576281658933
+  },
+  {
+    "case": "planar",
+    "level": 1e-06,
+    "trial": 10,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385441548895752,
+    "terminal_switch_norm": 0.05975489700474636,
+    "final_norm": 0.007964712095692014
+  },
+  {
+    "case": "planar",
+    "level": 1e-06,
+    "trial": 11,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385440412905339,
+    "terminal_switch_norm": 0.05975478503974633,
+    "final_norm": 0.00796452319472979
+  },
+  {
+    "case": "planar",
+    "level": 1e-05,
+    "trial": 0,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385382435131424,
+    "terminal_switch_norm": 0.05976610820757656,
+    "final_norm": 0.007976515241460423
+  },
+  {
+    "case": "planar",
+    "level": 1e-05,
+    "trial": 1,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385500879583448,
+    "terminal_switch_norm": 0.05974655180137313,
+    "final_norm": 0.007955907986865653
+  },
+  {
+    "case": "planar",
+    "level": 1e-05,
+    "trial": 2,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.00438539489873957,
+    "terminal_switch_norm": 0.05975889674749377,
+    "final_norm": 0.007968667136569062
+  },
+  {
+    "case": "planar",
+    "level": 1e-05,
+    "trial": 3,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0043855040451881155,
+    "terminal_switch_norm": 0.059746313939823624,
+    "final_norm": 0.00795595902323209
+  },
+  {
+    "case": "planar",
+    "level": 1e-05,
+    "trial": 4,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385589959897351,
+    "terminal_switch_norm": 0.059737699052576754,
+    "final_norm": 0.007946797866625227
+  },
+  {
+    "case": "planar",
+    "level": 1e-05,
+    "trial": 5,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0043852814916891525,
+    "terminal_switch_norm": 0.059772368209494324,
+    "final_norm": 0.007982495683314843
+  },
+  {
+    "case": "planar",
+    "level": 1e-05,
+    "trial": 6,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0043853934120998694,
+    "terminal_switch_norm": 0.05975692763298947,
+    "final_norm": 0.007965776490491414
+  },
+  {
+    "case": "planar",
+    "level": 1e-05,
+    "trial": 7,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385292853912426,
+    "terminal_switch_norm": 0.05975396263353334,
+    "final_norm": 0.007965232312925072
+  },
+  {
+    "case": "planar",
+    "level": 1e-05,
+    "trial": 8,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385489519452945,
+    "terminal_switch_norm": 0.05975549945579125,
+    "final_norm": 0.007964850206099942
+  },
+  {
+    "case": "planar",
+    "level": 1e-05,
+    "trial": 9,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385483969089221,
+    "terminal_switch_norm": 0.05975513390766243,
+    "final_norm": 0.007964805013477716
+  },
+  {
+    "case": "planar",
+    "level": 1e-05,
+    "trial": 10,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385403096648255,
+    "terminal_switch_norm": 0.05975381889946007,
+    "final_norm": 0.007963206851544691
+  },
+  {
+    "case": "planar",
+    "level": 1e-05,
+    "trial": 11,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385483969089221,
+    "terminal_switch_norm": 0.05975422281420675,
+    "final_norm": 0.00796480724761844
+  },
+  {
+    "case": "planar",
+    "level": 0.0001,
+    "trial": 0,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0043848882125583355,
+    "terminal_switch_norm": 0.05986720300564145,
+    "final_norm": 0.008085792243887604
+  },
+  {
+    "case": "planar",
+    "level": 0.0001,
+    "trial": 1,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0043860166923042065,
+    "terminal_switch_norm": 0.059640981231814154,
+    "final_norm": 0.007849758200257469
+  },
+  {
+    "case": "planar",
+    "level": 0.0001,
+    "trial": 2,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004384969830938723,
+    "terminal_switch_norm": 0.059804081194534835,
+    "final_norm": 0.008019398350061473
+  },
+  {
+    "case": "planar",
+    "level": 0.0001,
+    "trial": 3,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004386963636979546,
+    "terminal_switch_norm": 0.059582977991249196,
+    "final_norm": 0.007787678819261094
+  },
+  {
+    "case": "planar",
+    "level": 0.0001,
+    "trial": 4,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004386850034794998,
+    "terminal_switch_norm": 0.05964872479737744,
+    "final_norm": 0.007855522424637513
+  },
+  {
+    "case": "planar",
+    "level": 0.0001,
+    "trial": 5,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0043848882125583355,
+    "terminal_switch_norm": 0.05986720300564145,
+    "final_norm": 0.008085792243887604
+  },
+  {
+    "case": "planar",
+    "level": 0.0001,
+    "trial": 6,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.00438485611732331,
+    "terminal_switch_norm": 0.05975455411937304,
+    "final_norm": 0.007955372128885804
+  },
+  {
+    "case": "planar",
+    "level": 0.0001,
+    "trial": 7,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004386127153477526,
+    "terminal_switch_norm": 0.05975584314255254,
+    "final_norm": 0.007953688204270911
+  },
+  {
+    "case": "planar",
+    "level": 0.0001,
+    "trial": 8,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385874753896846,
+    "terminal_switch_norm": 0.05975546112175905,
+    "final_norm": 0.00796206266413093
+  },
+  {
+    "case": "planar",
+    "level": 0.0001,
+    "trial": 9,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004386881839338219,
+    "terminal_switch_norm": 0.05974352773162673,
+    "final_norm": 0.007953347686994081
+  },
+  {
+    "case": "planar",
+    "level": 0.0001,
+    "trial": 10,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004385751232797608,
+    "terminal_switch_norm": 0.059759033328866305,
+    "final_norm": 0.007970268828828227
+  },
+  {
+    "case": "planar",
+    "level": 0.0001,
+    "trial": 11,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.00438399275888024,
+    "terminal_switch_norm": 0.05975447857322656,
+    "final_norm": 0.007955545667271711
+  },
+  {
+    "case": "planar",
+    "level": 0.001,
+    "trial": 0,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004388568432860396,
+    "terminal_switch_norm": 0.05889101780297099,
+    "final_norm": 0.007359299013011195
+  },
+  {
+    "case": "planar",
+    "level": 0.001,
+    "trial": 1,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004380163505180779,
+    "terminal_switch_norm": 0.059982983127101194,
+    "final_norm": 0.008530604112500834
+  },
+  {
+    "case": "planar",
+    "level": 0.001,
+    "trial": 2,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004391745917058709,
+    "terminal_switch_norm": 0.05896021777064906,
+    "final_norm": 0.007443083047725147
+  },
+  {
+    "case": "planar",
+    "level": 0.001,
+    "trial": 3,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004379928964419855,
+    "terminal_switch_norm": 0.060006878027819135,
+    "final_norm": 0.008526077862242938
+  },
+  {
+    "case": "planar",
+    "level": 0.001,
+    "trial": 4,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004369831038918526,
+    "terminal_switch_norm": 0.06152156326141716,
+    "final_norm": 0.009888483277195452
+  },
+  {
+    "case": "planar",
+    "level": 0.001,
+    "trial": 5,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004399545621217027,
+    "terminal_switch_norm": 0.05759926546911485,
+    "final_norm": 0.005822940860955171
+  },
+  {
+    "case": "planar",
+    "level": 0.001,
+    "trial": 6,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004391004258314624,
+    "terminal_switch_norm": 0.059712371903158416,
+    "final_norm": 0.007994995113667904
+  },
+  {
+    "case": "planar",
+    "level": 0.001,
+    "trial": 7,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004388830908550356,
+    "terminal_switch_norm": 0.05970839109430001,
+    "final_norm": 0.008069950009304397
+  },
+  {
+    "case": "planar",
+    "level": 0.001,
+    "trial": 8,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004391154229870353,
+    "terminal_switch_norm": 0.05986943498498582,
+    "final_norm": 0.007895362004245912
+  },
+  {
+    "case": "planar",
+    "level": 0.001,
+    "trial": 9,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004381032738175028,
+    "terminal_switch_norm": 0.0596835871500722,
+    "final_norm": 0.008097033519796269
+  },
+  {
+    "case": "planar",
+    "level": 0.001,
+    "trial": 10,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004379544042848904,
+    "terminal_switch_norm": 0.05983374731488021,
+    "final_norm": 0.008079045747903458
+  },
+  {
+    "case": "planar",
+    "level": 0.001,
+    "trial": 11,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004368732163988476,
+    "terminal_switch_norm": 0.059624404115454444,
+    "final_norm": 0.007974215053605207
+  },
+  {
+    "case": "planar",
+    "level": 0.01,
+    "trial": 0,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004425905670574104,
+    "terminal_switch_norm": 0.05828386181995256,
+    "final_norm": 0.023573677565726595
+  },
+  {
+    "case": "planar",
+    "level": 0.01,
+    "trial": 1,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004342266505025005,
+    "terminal_switch_norm": 0.06796355656104218,
+    "final_norm": 0.02688990650031142
+  },
+  {
+    "case": "planar",
+    "level": 0.01,
+    "trial": 2,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004438110363997216,
+    "terminal_switch_norm": 0.06396413963027531,
+    "final_norm": 0.02546489902387586
+  },
+  {
+    "case": "planar",
+    "level": 0.01,
+    "trial": 3,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0043434445053462944,
+    "terminal_switch_norm": 0.06989807447421907,
+    "final_norm": 0.027627674591389383
+  },
+  {
+    "case": "planar",
+    "level": 0.01,
+    "trial": 4,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004241085818913359,
+    "terminal_switch_norm": 0.07376819011052743,
+    "final_norm": 0.028931157140791402
+  },
+  {
+    "case": "planar",
+    "level": 0.01,
+    "trial": 5,
+    "mode": "constant",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004529610555919161,
+    "terminal_switch_norm": 0.053268146126656944,
+    "final_norm": 0.021940805586477277
+  },
+  {
+    "case": "planar",
+    "level": 0.01,
+    "trial": 6,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004415526841782147,
+    "terminal_switch_norm": 0.05773984195244316,
+    "final_norm": 0.009410560870302877
+  },
+  {
+    "case": "planar",
+    "level": 0.01,
+    "trial": 7,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004340580572656294,
+    "terminal_switch_norm": 0.05891087217933359,
+    "final_norm": 0.00818282532042496
+  },
+  {
+    "case": "planar",
+    "level": 0.01,
+    "trial": 8,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004340580572656294,
+    "terminal_switch_norm": 0.058568709393004174,
+    "final_norm": 0.008333013955680217
+  },
+  {
+    "case": "planar",
+    "level": 0.01,
+    "trial": 9,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.0043032376189140464,
+    "terminal_switch_norm": 0.05932790312094088,
+    "final_norm": 0.00877770971010561
+  },
+  {
+    "case": "planar",
+    "level": 0.01,
+    "trial": 10,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004438110363997216,
+    "terminal_switch_norm": 0.05884936398615059,
+    "final_norm": 0.007925787954618495
+  },
+  {
+    "case": "planar",
+    "level": 0.01,
+    "trial": 11,
+    "mode": "changing",
+    "boundary": false,
+    "minimum_sampled_margin": 0.004416885101890422,
+    "terminal_switch_norm": 0.05959075114334316,
+    "final_norm": 0.00873825835532154
+  }
+]

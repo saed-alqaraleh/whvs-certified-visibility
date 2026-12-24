@@ -1,0 +1,146 @@
+[
+  {
+    "start": 0,
+    "draw": 16,
+    "interval": [
+      "35",
+      "35.001"
+    ],
+    "steps": 21,
+    "half_width": "1e-6",
+    "status": "certified",
+    "radial_updates": 180
+  },
+  {
+    "start": 0,
+    "draw": 16,
+    "interval": [
+      "40",
+      "40.001"
+    ],
+    "steps": 21,
+    "half_width": "1e-6",
+    "status": "certified",
+    "radial_updates": 181
+  },
+  {
+    "start": 0,
+    "draw": 16,
+    "interval": [
+      "49.999",
+      "50"
+    ],
+    "steps": 21,
+    "half_width": "1e-6",
+    "status": "certified",
+    "radial_updates": 181
+  },
+  {
+    "start": 1,
+    "draw": 36,
+    "interval": [
+      "35",
+      "35.001"
+    ],
+    "steps": 3,
+    "half_width": "1e-6",
+    "status": "certified",
+    "radial_updates": 204
+  },
+  {
+    "start": 1,
+    "draw": 36,
+    "interval": [
+      "40",
+      "40.001"
+    ],
+    "steps": 3,
+    "half_width": "1e-6",
+    "status": "certified",
+    "radial_updates": 204
+  },
+  {
+    "start": 1,
+    "draw": 36,
+    "interval": [
+      "49.999",
+      "50"
+    ],
+    "steps": 3,
+    "half_width": "1e-6",
+    "status": "certified",
+    "radial_updates": 204
+  },
+  {
+    "start": 2,
+    "draw": 59,
+    "interval": [
+      "35",
+      "35.001"
+    ],
+    "steps": 4,
+    "half_width": "1e-6",
+    "status": "certified",
+    "radial_updates": 195
+  },
+  {
+    "start": 2,
+    "draw": 59,
+    "interval": [
+      "40",
+      "40.001"
+    ],
+    "steps": 4,
+    "half_width": "1e-6",
+    "status": "certified",
+    "radial_updates": 195
+  },
+  {
+    "start": 2,
+    "draw": 59,
+    "interval": [
+      "49.999",
+      "50"
+    ],
+    "steps": 4,
+    "half_width": "1e-6",
+    "status": "certified",
+    "radial_updates": 195
+  },
+  {
+    "start": 3,
+    "draw": 97,
+    "interval": [
+      "35",
+      "35.001"
+    ],
+    "steps": 5,
+    "half_width": "1e-6",
+    "status": "certified",
+    "radial_updates": 206
+  },
+  {
+    "start": 3,
+    "draw": 97,
+    "interval": [
+      "40",
+      "40.001"
+    ],
+    "steps": 5,
+    "half_width": "1e-6",
+    "status": "certified",
+    "radial_updates": 206
+  },
+  {
+    "start": 3,
+    "draw": 97,
+    "interval": [
+      "49.999",
+      "50"
+    ],
+    "steps": 5,
+    "half_width": "1e-6",
+    "status": "certified",
+    "radial_updates": 206
+  }
+]

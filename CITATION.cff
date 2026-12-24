@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite this research software and the associated article."
+title: "Interval-Certified Visibility and Convergence of Hybrid Visual Servoing Under Sampled-Data Control"
+type: software
+authors:
+  - family-names: "Abdul Hafez"
+    given-names: "A. H."
+    affiliation: "King Faisal University"
+    orcid: "https://orcid.org/0000-0002-1908-5521"
+  - family-names: "Alqaraleh"
+    given-names: "Saed"
+    affiliation: "Mutah University"
+    orcid: "https://orcid.org/0000-0002-7146-3905"
+  - family-names: "Alhumam"
+    given-names: "Abdulaziz"
+    affiliation: "King Faisal University"
+    orcid: "https://orcid.org/0000-0001-7778-2838"
+license: MIT
+version: "1.0.0"
+repository-code: "https://github.com/saed-alqaraleh/whvs-certified-visibility"
+keywords: ["visual servoing", "interval analysis", "sampled-data systems", "visibility constraints", "constrained control"]

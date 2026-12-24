@@ -1,0 +1,62 @@
+[
+  {
+    "translation_m": "1e-9",
+    "rotation_rad": "1e-9",
+    "status": "certified",
+    "ultimate_pose_norm_upper": "[0.0000000306517229975300394450092574753737220130875773, 0.0000000306517229975300394450092574753737220130875773]"
+  },
+  {
+    "translation_m": "1e-8",
+    "rotation_rad": "1e-8",
+    "status": "certified",
+    "ultimate_pose_norm_upper": "[0.000000306517229975300394450092574753737220130877141, 0.000000306517229975300394450092574753737220130877141]"
+  },
+  {
+    "translation_m": "1e-7",
+    "rotation_rad": "1e-7",
+    "status": "certified",
+    "ultimate_pose_norm_upper": "[0.00000306517229975300394450092574753737220130877141, 0.00000306517229975300394450092574753737220130877141]"
+  },
+  {
+    "translation_m": "1e-6",
+    "rotation_rad": "1e-6",
+    "status": "certified",
+    "ultimate_pose_norm_upper": "[0.0000306517229975300394450092574753737220130878893, 0.0000306517229975300394450092574753737220130878893]"
+  },
+  {
+    "translation_m": "1e-5",
+    "rotation_rad": "1e-5",
+    "status": "inconclusive",
+    "reason": "initial update 7: interval preconditioner too wide"
+  },
+  {
+    "translation_m": "1e-4",
+    "rotation_rad": "1e-4",
+    "status": "inconclusive",
+    "reason": "initial update 0: interval preconditioner too wide"
+  },
+  {
+    "translation_m": "1e-6",
+    "rotation_rad": "0",
+    "status": "certified",
+    "ultimate_pose_norm_upper": "[0.0000216740411866051401865731798950599704296577466, 0.0000216740411866051401865731798950599704296577466]"
+  },
+  {
+    "translation_m": "1e-5",
+    "rotation_rad": "0",
+    "status": "inconclusive",
+    "reason": "initial update 15: interval preconditioner too wide"
+  },
+  {
+    "translation_m": "0",
+    "rotation_rad": "1e-6",
+    "status": "certified",
+    "ultimate_pose_norm_upper": "[0.0000216740411866051401865731798950599704296577466, 0.0000216740411866051401865731798950599704296577466]"
+  },
+  {
+    "translation_m": "0",
+    "rotation_rad": "1e-5",
+    "status": "inconclusive",
+    "reason": "initial update 13: interval preconditioner too wide"
+  }
+]

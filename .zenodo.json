@@ -1,0 +1,31 @@
+{
+  "title": "Interval-Certified Visibility and Convergence of Hybrid Visual Servoing Under Sampled-Data Control \u2014 research software and data",
+  "upload_type": "software",
+  "description": "Interval verification implementations, certificate records, simulation results and estimator replay tools for sampled-data hybrid visual servoing. Original software: MIT; original data and figures: CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Abdul Hafez, A. H.",
+      "affiliation": "King Faisal University",
+      "orcid": "0000-0002-1908-5521"
+    },
+    {
+      "name": "Alqaraleh, Saed",
+      "affiliation": "Mutah University",
+      "orcid": "0000-0002-7146-3905"
+    },
+    {
+      "name": "Alhumam, Abdulaziz",
+      "affiliation": "King Faisal University",
+      "orcid": "0000-0001-7778-2838"
+    }
+  ],
+  "keywords": [
+    "visual servoing",
+    "interval analysis",
+    "sampled-data systems",
+    "visibility constraints",
+    "constrained control"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}

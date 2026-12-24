@@ -1,0 +1,26 @@
+[
+  {
+    "translation_m": "2e-7",
+    "rotation_rad": "2e-7",
+    "status": "certified",
+    "ultimate_pose_norm_upper": "[0.00000613034459950600788900185149507474440261754282, 0.00000613034459950600788900185149507474440261754282]"
+  },
+  {
+    "translation_m": "4e-7",
+    "rotation_rad": "4e-7",
+    "status": "certified",
+    "ultimate_pose_norm_upper": "[0.0000122606891990120157780037029901494888052350856, 0.0000122606891990120157780037029901494888052350856]"
+  },
+  {
+    "translation_m": "6e-7",
+    "rotation_rad": "6e-7",
+    "status": "inconclusive",
+    "reason": "initial update 26: interval preconditioner too wide"
+  },
+  {
+    "translation_m": "8e-7",
+    "rotation_rad": "8e-7",
+    "status": "inconclusive",
+    "reason": "initial update 24: interval preconditioner too wide"
+  }
+]

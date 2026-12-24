@@ -1,0 +1,112 @@
+[
+  {
+    "index": 0,
+    "weight": [
+      "49.999",
+      "50"
+    ],
+    "early_updates": 26,
+    "steps": 26,
+    "status": "certified",
+    "radial_updates": 177
+  },
+  {
+    "index": 1,
+    "weight": [
+      "35",
+      "35.001"
+    ],
+    "early_updates": 1,
+    "steps": 27,
+    "status": "certified",
+    "radial_updates": 176
+  },
+  {
+    "index": 2,
+    "weight": [
+      "40",
+      "40.001"
+    ],
+    "early_updates": 1,
+    "steps": 27,
+    "status": "certified",
+    "radial_updates": 176
+  },
+  {
+    "index": 3,
+    "weight": [
+      "45",
+      "45.001"
+    ],
+    "early_updates": 1,
+    "steps": 27,
+    "status": "certified",
+    "radial_updates": 176
+  },
+  {
+    "index": 4,
+    "weight": [
+      "35",
+      "35.001"
+    ],
+    "early_updates": 5,
+    "steps": 27,
+    "status": "certified",
+    "radial_updates": 176
+  },
+  {
+    "index": 5,
+    "weight": [
+      "40",
+      "40.001"
+    ],
+    "early_updates": 5,
+    "steps": 27,
+    "status": "certified",
+    "radial_updates": 176
+  },
+  {
+    "index": 6,
+    "weight": [
+      "40",
+      "40.001"
+    ],
+    "early_updates": 26,
+    "steps": 27,
+    "status": "certified",
+    "radial_updates": 176
+  },
+  {
+    "index": 7,
+    "weight": [
+      "36",
+      "36.001"
+    ],
+    "early_updates": 26,
+    "steps": 28,
+    "status": "certified",
+    "radial_updates": 174
+  },
+  {
+    "index": 8,
+    "weight": [
+      "35",
+      "35.01"
+    ],
+    "early_updates": 1,
+    "steps": 27,
+    "status": "certified",
+    "radial_updates": 176
+  },
+  {
+    "index": 9,
+    "weight": [
+      "40",
+      "40.01"
+    ],
+    "early_updates": 1,
+    "steps": 27,
+    "status": "certified",
+    "radial_updates": 176
+  }
+]

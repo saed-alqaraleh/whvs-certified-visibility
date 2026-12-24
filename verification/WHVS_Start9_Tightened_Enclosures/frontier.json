@@ -1,0 +1,32 @@
+[
+  {
+    "width": "1e-6",
+    "band": ".002",
+    "status": "inconclusive",
+    "reason": "update 20: interval preconditioner too wide"
+  },
+  {
+    "width": "1e-6",
+    "band": ".003",
+    "status": "inconclusive",
+    "reason": "update 15: interval preconditioner too wide"
+  },
+  {
+    "width": "2e-6",
+    "band": ".001",
+    "status": "inconclusive",
+    "reason": "update 19: interval preconditioner too wide"
+  },
+  {
+    "width": "3e-6",
+    "band": ".001",
+    "status": "inconclusive",
+    "reason": "update 12: sample inequalities undecided"
+  },
+  {
+    "width": "5e-6",
+    "band": ".001",
+    "status": "inconclusive",
+    "reason": "update 6: interval preconditioner too wide"
+  }
+]

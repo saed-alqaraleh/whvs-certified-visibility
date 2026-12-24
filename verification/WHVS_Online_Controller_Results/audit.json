@@ -1,0 +1,30 @@
+[
+  {
+    "start": 8,
+    "dt": 0.02,
+    "time": 0.0,
+    "constraint": 2,
+    "slack_upper_estimate": -0.0004124049227067118
+  },
+  {
+    "start": 9,
+    "dt": 0.02,
+    "time": 0.0,
+    "constraint": 2,
+    "slack_upper_estimate": -0.022590684697092876
+  },
+  {
+    "start": 8,
+    "dt": 0.01,
+    "time": 0.0,
+    "constraint": 2,
+    "slack_upper_estimate": -0.0004124049227067118
+  },
+  {
+    "start": 9,
+    "dt": 0.01,
+    "time": 0.0,
+    "constraint": 2,
+    "slack_upper_estimate": -0.022590684697092876
+  }
+]

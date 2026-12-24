@@ -1,0 +1,119 @@
+[
+  {
+    "index": 0,
+    "half_width": "1e-7",
+    "band": "1e-5",
+    "steps": 26,
+    "free": null,
+    "status": "inconclusive",
+    "reason": "update 19: sample inequalities undecided"
+  },
+  {
+    "index": 1,
+    "half_width": "1.25e-7",
+    "band": "1e-6",
+    "steps": 26,
+    "free": null,
+    "status": "inconclusive",
+    "reason": "update 18: interval preconditioner too wide"
+  },
+  {
+    "index": 2,
+    "half_width": "2e-7",
+    "band": "1e-5",
+    "steps": 26,
+    "free": null,
+    "status": "inconclusive",
+    "reason": "update 12: sample inequalities undecided"
+  },
+  {
+    "index": 3,
+    "half_width": "5e-7",
+    "band": "1e-6",
+    "steps": 26,
+    "free": 3,
+    "status": "inconclusive",
+    "reason": "update 7: interval preconditioner too wide"
+  },
+  {
+    "index": 4,
+    "half_width": "1e-6",
+    "band": "1e-6",
+    "steps": 26,
+    "free": 3,
+    "status": "inconclusive",
+    "reason": "update 4: interval preconditioner too wide"
+  },
+  {
+    "index": 5,
+    "half_width": "1e-6",
+    "band": "1e-4",
+    "steps": 26,
+    "free": 3,
+    "status": "inconclusive",
+    "reason": "update 4: interval preconditioner too wide"
+  },
+  {
+    "index": 6,
+    "half_width": "1e-6",
+    "band": ".001",
+    "steps": 26,
+    "free": null,
+    "status": "inconclusive",
+    "reason": "update 3: interval preconditioner too wide"
+  },
+  {
+    "index": 7,
+    "half_width": "1e-6",
+    "band": ".01",
+    "steps": 26,
+    "free": null,
+    "status": "inconclusive",
+    "reason": "update 1: sample inequalities undecided"
+  },
+  {
+    "index": 8,
+    "half_width": "1e-5",
+    "band": ".001",
+    "steps": 26,
+    "free": null,
+    "status": "inconclusive",
+    "reason": "update 1: interval preconditioner too wide"
+  },
+  {
+    "index": 9,
+    "half_width": "1e-5",
+    "band": ".01",
+    "steps": 26,
+    "free": null,
+    "status": "inconclusive",
+    "reason": "update 0: sample inequalities undecided"
+  },
+  {
+    "index": 10,
+    "half_width": "1e-4",
+    "band": ".001",
+    "steps": 26,
+    "free": null,
+    "status": "inconclusive",
+    "reason": "update 0: interval preconditioner too wide"
+  },
+  {
+    "index": 11,
+    "half_width": "1e-6",
+    "band": ".1",
+    "steps": 26,
+    "free": 3,
+    "status": "inconclusive",
+    "reason": "update 0: sample inequalities undecided"
+  },
+  {
+    "index": 12,
+    "half_width": "1e-6",
+    "band": "1",
+    "steps": 26,
+    "free": 1,
+    "status": "inconclusive",
+    "reason": "update 0: interval preconditioner too wide"
+  }
+]
