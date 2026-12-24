@@ -2,7 +2,7 @@
 
 **Validated intersample visibility · Certified equilibrium analysis · Hybrid visual servoing**
 
-[![Archived evidence verification](https://github.com/saed-alqaraleh/whvs-certified-visibility/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/saed-alqaraleh/whvs-certified-visibility/actions/workflows/verify.yml) [![Software: MIT](https://img.shields.io/badge/software-MIT-blue)](LICENSE) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-blue)](LICENSE-DATA)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25613238.svg)](https://doi.org/10.5281/zenodo.25613238) [![Archived evidence verification](https://github.com/saed-alqaraleh/whvs-certified-visibility/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/saed-alqaraleh/whvs-certified-visibility/actions/workflows/verify.yml) [![Software: MIT](https://img.shields.io/badge/software-MIT-blue)](LICENSE) [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-blue)](LICENSE-DATA)
 
 Hybrid visual servoing combines image and pose errors to balance feature visibility and direct camera motion. A positive pose weight alone, however, does not exclude undesired stable equilibria, and visibility at controller updates does not establish visibility between them. **This research connects interval-validated equilibrium analysis with constructive weight scheduling to certify visibility throughout sampled-data holds and convergence to the desired pose.**
 
