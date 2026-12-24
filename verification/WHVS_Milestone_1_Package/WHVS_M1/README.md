@@ -32,7 +32,7 @@ The scripts resolve output locations relative to their own directory. The first 
 - `results/interval_bounds.json`: interval enclosures and rounded numerical bounds.
 - `results/trajectories.npz`: arrays of trajectory samples.
 - `results/branch.csv`: only successfully refined equilibrium points. Failure of continuation is not proof of bifurcation or absence of roots.
-- `results/trajectories.pdf` and `.png`, `results/equilibrium_image.pdf`: figures.
+- `results/trajectories.png`: trajectory preview; the plotting driver regenerates PDF figures.
 
 ## Coordinate and weight conventions
 

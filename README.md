@@ -24,7 +24,7 @@ The interval certificates use the stated pose-chart hold, target geometry and in
 
 ![Certified intersample visibility margins](figures/overview/certificate_margins.png)
 
-*Certified margin bounds and sampled margins for the prescribed schedule. [Original publication figure (PDF)](figures/published/certificate_margins.pdf).*
+*Certified margin bounds and sampled margins for the prescribed schedule.*
 
 ## Framework and analytical contributions
 
@@ -97,7 +97,7 @@ The CPU workflow checks the SHA-256 inventory, Python syntax, linked equilibrium
 | Mathematical regeneration | Original `mpmath.iv` implementations for equilibrium, interval propagation, terminal bounds and bounded errors |
 | Simulation reproduction | Camera model, controller implementations, frozen starts, configurations and numerical drivers |
 | Estimator characterization | Synthetic replay and an interface for externally recorded measurements |
-| Figure generation | Original numerical outputs and plotting scripts; publication PDFs preserved |
+| Figure generation | Original numerical outputs and plotting scripts |
 
 For a direct terminal-bound calculation, from the repository root:
 
@@ -125,7 +125,7 @@ The evaluation includes 150 random starts per geometry and 14 near-border starts
 
 ![Image trajectories for Case 1a](figures/overview/img_traj_case1.png)
 
-*[Original Case 1a image trajectories (PDF)](figures/published/img_traj_case1.pdf) · [Planar trajectories (PDF)](figures/published/img_traj_planar.pdf) · [Robustness evaluation (PDF)](figures/published/robust.pdf).*
+*Image trajectories for the Case 1a benchmark.*
 
 See [simulation summaries](simulation_study/out/summary.json), [additional evaluations](simulation_study/out/extra.json), and [robustness records](simulation_study/out/robust.json). These experiments characterize simulated performance; they do not extend the interval guarantees to arbitrary initial poses or physical hardware.
 
@@ -136,7 +136,7 @@ See [simulation summaries](simulation_study/out/summary.json), [additional evalu
 | `verification/` | Interval arithmetic, root continuation, feasibility, sampled-data and bounded-error certificates |
 | `benchmark/` | Camera models, selected certificates and controller comparison |
 | `simulation_study/` | Simulation drivers, controller implementations and original numerical outputs |
-| `figures/` | Publication figures, plotting implementations and README previews |
+| `figures/` | Plotting implementations and README previews |
 | `replay_protocol/` | Estimator characterization, synthetic replay and measurement interface |
 | `scripts/` | Archived-evidence verification |
 | `docs/` | Reproduction instructions, manuscript correspondence and rights |

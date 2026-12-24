@@ -32,7 +32,7 @@ python makefigs.py
 python robfig.py
 ```
 
-From the repository root, `mkdir -p out_b && cd out_b && python ../figures/eq.py ../benchmark && python ../figures/figs.py ../benchmark` regenerates the equilibrium and certificate plots. The publication PDFs in `figures/published/` are preserved; the compact layouts are not identical to the standard plotting workflow.
+From the repository root, `mkdir -p out_b && cd out_b && python ../figures/eq.py ../benchmark && python ../figures/figs.py ../benchmark` regenerates the equilibrium and certificate plots. The plotting workflow regenerates the numerical plots; layouts may differ from the article figures.
 
 The benchmark directory contains the four planar records used by the comparison driver; the full twelve-route set is in `verification/WHVS_Planar_Target_Transfer/`.
 

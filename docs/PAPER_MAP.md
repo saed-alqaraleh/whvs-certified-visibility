@@ -9,7 +9,7 @@
 | Table 3: planar transfer | [Planar transfer](../verification/WHVS_Planar_Target_Transfer/) |
 | Section 4 / Table 4: bounded errors | [Pose estimation error](../verification/WHVS_Pose_Estimation_Error/) |
 | Simulation study | [Simulation outputs](../simulation_study/out/), [benchmark](../benchmark/) |
-| Publication figures | [Original PDFs](../figures/published/) |
+| Publication figures | [Plotting implementations](../figures/), [simulation plotting scripts](../simulation_study/) |
 | Estimator replay | [Replay protocol](../replay_protocol/) |
 
 See [reproduction workflows](REPRODUCIBILITY.md) for commands. The archived records and regenerated results are distinct evidence types.
