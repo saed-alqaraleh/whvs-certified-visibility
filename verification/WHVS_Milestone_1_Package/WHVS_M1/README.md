@@ -1,8 +1,6 @@
 # Weighted hybrid visual servoing — Milestone 1
 
-Prepared 15 November 2026 for Dr. A. H. Abdul Hafez.
-
-Read **WHVS_Milestone_1.pdf** first. Editable LaTeX source is included.
+Historical continuous-time baseline and numerical equilibrium analysis.
 
 ## Main results
 
@@ -24,13 +22,6 @@ python verify_interval_bounds.py
 
 The scripts resolve output locations relative to their own directory. The first run generates all root checks, 24 failure trajectories, 48 certified-ball trajectories, a limited continuation, plots and JSON/CSV/NPZ records. Assertions fail if the principal numerical checks fail. It uses a documented root seed, not an exhaustive root search. Runtime depends on hardware (typically minutes).
 
-To compile the report on a normal TeX installation, from this folder:
-
-```bash
-pdflatex WHVS_Milestone_1.tex
-pdflatex WHVS_Milestone_1.tex
-```
-
 ## Files
 
 - `model.py`: pinhole camera, analytic feature Jacobian, physical twist map, weighted controller.
@@ -42,8 +33,6 @@ pdflatex WHVS_Milestone_1.tex
 - `results/trajectories.npz`: arrays of trajectory samples.
 - `results/branch.csv`: only successfully refined equilibrium points. Failure of continuation is not proof of bifurcation or absence of roots.
 - `results/trajectories.pdf` and `.png`, `results/equilibrium_image.pdf`: figures.
-- `WHVS_Milestone_1.tex` and `.pdf`: derivation, proof, experiment and next research decisions.
-- `SHA256SUMS.txt`: checksums for the package's other files.
 
 ## Coordinate and weight conventions
 
@@ -51,6 +40,3 @@ Goal-camera-frame landmarks are reconstructed from Table IV Case 1a of Colotti e
 
 rho is the ratio of **squared** residual multipliers: rho=lambda_image^2/lambda_pose^2. Ratios and certificates depend on the declared unit normalization. Controller gain k=1 in simulations.
 
-## Next decision
-
-The result supports continued investigation, not a T-RO submission yet. Prioritize independent proof review, reproduction of the original adaptive schedule, validated root continuation, and a substantially enlarged anisotropic certified region. Do not add complexity or claim global stability before that gate is passed.

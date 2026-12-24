@@ -32,10 +32,6 @@ Unit-peak normalization omits the logarithmic prefactor. These choices address t
 
 Test σ_d ∈ {0.025,0.10} and σ_r ∈ {0.05,0.20} in normalized image and length coordinates respectively. Use both normalizations and nine matched starts, one at the fixed-ratio wrong pose and eight with norm-0.01 seeded perturbations. In each run, the line reference is recomputed from its initial pose and held fixed. All 72 integrations reached the goal tolerance 10⁻⁴ by 15 s at k=1. The worst final norm was 9.22×10⁻⁷, the smallest sampled image margin was 0.02458, and the largest sampled log ratio was 1.147 (ρ≈3.15). No run triggered the upper ratio guard or the visibility/depth termination event. These are simulated trajectories with sampled margins. The fixed-ratio trap occurs at a weight ratio substantially outside the range visited in these runs, so this experiment does not establish global convergence of the adaptive law or reproducing the fixed-ratio trap under it.
 
-## Research decision
-
-The nominal certificate and the stable branch now support a quantitative comparison. A stronger manuscript result would connect a broader span of equilibria with elimination or instability thresholds and use geometry-dependent anisotropic sets to extend the certificate past the restrictive FOV plane. The original schedule should be evaluated with any recovered parameter conventions and additional visible initial poses that actually activate its image weighting. Priority and hardware validation remain open.
-
 ## Reproduce
 
 Use Python 3 with NumPy, SciPy and mpmath. Run `python run.py` followed by `python linked.py` from this folder. Results are stored in `results/region.json`, `results/continuation.json`, `results/linked.json`, and `results/adaptive.json`. The branch computation uses numerical candidates only as seeds. The assertions and interval enclosures determine which claims are accepted.
